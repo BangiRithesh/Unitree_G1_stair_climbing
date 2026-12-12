@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+/.venv/
+/runs/*
+!/runs/ppo_32768/
+/runs/ppo_32768/*
+!/runs/ppo_32768/final_model.zip
+/local-*.json
