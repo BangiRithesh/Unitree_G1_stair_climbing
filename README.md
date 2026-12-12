@@ -4,10 +4,17 @@ A MuJoCo project for stair locomotion with the 29-DoF Unitree G1. On the default
 
 ## Demo videos
 
-| Video | What to watch |
-| --- | --- |
-| [Full staircase run](g1_stairs_demo.mp4) · 42 s | Alternating feet on ascent, placing both feet on each tread during descent, and stopping on level ground |
-| [Contact correction comparison](contact_comparison.mp4) · 35 s | Matched seed 8101. The left panel uses a fixed stair estimate. The right panel updates the estimated riser height from foot contacts. |
+### Full staircase run
+
+The G1 alternates feet on the way up, places both feet on each tread on the way down, and stops on level ground. [Open MP4](g1_stairs_demo.mp4)
+
+https://github.com/user-attachments/assets/71609f9c-851d-447f-bb17-489a2eec7165
+
+### Contact correction comparison
+
+Both panels replay seed 8101. The left uses a fixed stair estimate. The right updates the estimated riser height from foot contacts. [Open MP4](contact_comparison.mp4)
+
+https://github.com/user-attachments/assets/0e1bae0f-b712-434f-a30c-c11b56b1deee
 
 ## Run the simulation
 
